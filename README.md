@@ -20,7 +20,7 @@ December 2014 patch — all 8 archives, 61,993 sound effects, and 1,922 streamed
 byte-for-byte). SAFT reads the game's own archive and audio config files directly rather than assuming
 fixed file layouts, so it should work with any PC version of the classic GTA San Andreas.
 
-**⚠️ IMPORTANT: SAFT does NOT work with GTA: The Trilogy – Definitive Edition.** Even though it has
+**IMPORTANT: SAFT does NOT work with GTA: The Trilogy – Definitive Edition.** Even though it has
 "San Andreas" in the name, the Definitive Edition (released 2021) is a completely different, separate
 game — it runs on entirely different technology than the classic PC version, so none of its files match
 what SAFT knows how to read. If the game you own is called "Grand Theft Auto: San Andreas – The
